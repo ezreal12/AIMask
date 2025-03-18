@@ -22,17 +22,35 @@
     <!-- 메인 콘텐츠 영역 -->
     <!-- 추후 기능 버튼 등이 이곳에 추가될 예정 -->
 
-    <!-- 디버그 모드 전용 테스트 버튼 (기본적으로 숨김) -->
-    <Button
-        android:id="@+id/btnTestAutoInput"
+    <!-- 디버그 모드 전용 테스트 버튼 영역 -->
+    <LinearLayout
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="자동 입력 테스트"
-        android:visibility="gone"
+        android:orientation="vertical"
+        android:gravity="center"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/tvTitle"
-        app:layout_constraintVertical_bias="0.9" />
+        app:layout_constraintVertical_bias="0.9">
+
+        <!-- 자동 입력 테스트 버튼 -->
+        <Button
+            android:id="@+id/btnTestAutoInput"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="자동 입력 테스트"
+            android:visibility="gone"
+            android:layout_marginBottom="8dp" />
+
+        <!-- 플로팅 버튼 테스트 버튼 -->
+        <Button
+            android:id="@+id/btnTestFloatingButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="플로팅 버튼 테스트"
+            android:visibility="gone" />
+
+    </LinearLayout>
 
 </androidx.constraintlayout.widget.ConstraintLayout>
